@@ -34,7 +34,7 @@ To work collaboratively you should first create your own branch of the repo. You
 
 You should now be able to commit your change (your modified file, same filename) to this branch, and then "sync" or "publish" this branch to the website. An alert will appear that there is a "pushed" branch, and you'll be offered the option to compare the branches.
 
-<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Alert%20to%20Create%20Pull%20Request.png" alt="Alert to Create Pull Request" height="80">
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Alert%20to%20Create%20Pull%20Request.png" alt="Alert to Create Pull Request" height="70">
 
 Click that button, and you'll be taken to a screen where you can generate the pull request, by adding a comment (useful, explaining what you did).
 
@@ -48,7 +48,7 @@ Hopefully the branches can be merged (i.e. there are no conflicts anywhere). Not
 
 The Request appears in the Pull Request tab. There should be a green button allowing you to approve the merge of your branch to the Master.
 
-<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Merge%20the%20Pull%20Request.png" alt="Merge the Pull Request" height="220">
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Merge%20the%20Pull%20Request.png" alt="Merge the Pull Request" height="200">
 
 If there are problems with the change, comments can be made at the bottom of the page. There are a whole bunch of review options at this point. When you click "merge" you may be asked for confirmation, and then it's done. 
 

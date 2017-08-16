@@ -1,16 +1,18 @@
-**Let's say that there's a file on Github somewhere, and you'd like to edit it and post a new version. For example a Chemdraw file where you'd like to change the structure of a molecule.**
+**There's a file on Github somewhere, and you'd like to edit it and post a new version. For example a Chemdraw file where you'd like to change the structure of a molecule.**
 
-With a Github account you should be able to download the file from the relevant repository ("repo"), modify it and upload a new version (renamed file). If you can't, you need to be given extra permissions.
+With a Github account you should be able to download the file from the relevant repository ("repo"), modify it and upload a new version (renamed file). If you can't, you need to be given extra permissions. Ping an admin person.
 
-But doing this directly means you miss out on a powerful aspect of Github, which is able to keep all previous versions of a file without the need to change the filename, and includes a "checking" step before your version of the file is accepted. This helps quality control. This is a guide on how to get involved in editing OSM files on Github.
+But doing this directly means you miss out on a powerful aspect of Github, which is able to keep all previous versions of a file without the need to change the filename, and includes a "checking" step before your version of the file is accepted. _This helps quality control_.
+
+This is a guide on how to get involved in editing OSM files on Github.
 
 ## Step 1. Download and install the Github desktop client.
 
 ## Step 2. Get the repo onto your computer.
 
-Find the repository containing the file that you're interested in (let's say it's a Chemdraw file called "Tester"). Let's say we've spotted a mistake in a diagram in the wiki for Series 4 and need to add a methyl group to the structure. So we go to the Series 4 repo, containing all the wiki files, and we need to get all these files onto our laptop. So we download the repo by clicking on the relevant button:
+Find the repository containing the file that you're interested in (let's say it's a Chemdraw file called "Tester"). Let's say we've spotted a mistake in a diagram in the wiki for Series 4 and need to add a methyl group to the structure. So we go to the Series 4 repo, containing all the wiki files, and we need to get all these files onto our laptop. So we download the repo to the Desktop client by clicking on the relevant button:
 
-<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Chase%20Difluorobenzamide.png" alt="The Chase Difluorobenzamide" height="220">
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Downloading%20a%20Repo.png" alt="Downloading a Repo" height="220">
 
 The software puts all the repo files onto your hard drive where you specify. This version is the Master version of the repo. Now what you can do is open and modify the file you want, save it (same file name, just save it), and then replace the online file with your new version directly. To do this you go to the Github desktop client, which will have noticed that you altered a file, and you just "Commit to Master" (with a comment as to why)
 

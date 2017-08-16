@@ -12,7 +12,7 @@ This is a guide on how to get involved in editing OSM files on Github.
 
 Find the repository containing the file that you're interested in (let's say it's a Chemdraw file called "Tester"). Let's say we've spotted a mistake in a diagram in the wiki for Series 4 and need to add a methyl group to the structure. So we go to the Series 4 repo, containing all the wiki files, and we need to get all these files onto our laptop. So we download the repo to the Desktop client by clicking on the relevant button:
 
-<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Downloading%20a%20Repo.png" alt="Downloading a Repo" height="220">
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Downloading%20a%20Repo.png" alt="Downloading a Repo" height="180">
 
 The software puts all the repo files onto your hard drive where you specify. This version is the Master version of the repo. Now what you can do is open and modify the file you want, save it (same file name, just save it), and then replace the online file with your new version directly. To do this you go to the Github desktop client, which will have noticed that you altered a file, and you just "Commit to Master" (with a comment as to why)
 

@@ -16,11 +16,11 @@ Find the repository containing the file that you're interested in (let's say it'
 
 The software puts all the repo files onto your hard drive where you specify. This version is the Master version of the repo. Now what you can do is open and modify the file you want, save it (same file name, just save it), and then replace the online file with your new version directly. To do this you go to the Github desktop client, which will have noticed that you altered a file, and you just "Commit to Master" (with a comment as to why)
 
-
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Commit%20directly%20to%20Master.png" alt="Commit Directly to Master" height="300">
 
 and then click "sync".
 
-
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Sync%20Button.png" alt="Syncing" height="100">
 
 Hey presto the online file is updated for all to see.
 

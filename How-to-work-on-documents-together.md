@@ -6,7 +6,9 @@ But doing this directly means you miss out on a powerful aspect of Github, which
 
 ## Step 1. Download and install the Github desktop client.
 
-## Step 2. Get the repo onto your computer. Find the repository containing the file that you're interested in (let's say it's a Chemdraw file called "Tester"). Let's say we've spotted a mistake in a diagram in the wiki for Series 4 and need to add a methyl group to the structure. So we go to the Series 4 repo, containing all the wiki files, and we need to get all these files onto our laptop. So we download the repo by clicking on the relevant button:
+## Step 2. Get the repo onto your computer.
+
+Find the repository containing the file that you're interested in (let's say it's a Chemdraw file called "Tester"). Let's say we've spotted a mistake in a diagram in the wiki for Series 4 and need to add a methyl group to the structure. So we go to the Series 4 repo, containing all the wiki files, and we need to get all these files onto our laptop. So we download the repo by clicking on the relevant button:
 
 <img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Chase%20Difluorobenzamide.png" alt="The Chase Difluorobenzamide" height="220">
 
@@ -40,5 +42,9 @@ If that's all you want to do, you can delete your branch, but if you are likely 
 
 All previous versions of a file can be found by clicking on the file (on the website) and going to the "history" button.
 
+There may be other ways in which you find you have options to create pull requests, if you edit files directly on the website:
 
+
+
+Again, unless you're sure that you know what you're doing, or the change is minor/uncontroversial, don't commit directly to the Master.
 

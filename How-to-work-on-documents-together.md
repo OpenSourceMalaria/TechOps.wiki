@@ -28,7 +28,11 @@ and then click "sync".
 
 Hey presto the online file is updated for all to see.
 
-**But this is not great**. Nobody is alerted to the change you made and nobody checks it. So you should only do this if you're the only one working on a file and you're absolutely certain that the change is fine. Much better is to use Pull Requests.
+**But this is not great**. Nobody is alerted to the change you made and nobody checks it. So you should only do this if you're the only one working on a file and you're absolutely certain that the change is fine.
+
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Commit%20Directly%20to%20Master.jpg" alt="Flowchart for Committing Directly to Master" height="250">
+
+Much better is to use Pull Requests.
 
 ## Step 3. Create a Pull Request
 

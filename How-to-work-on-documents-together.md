@@ -1,6 +1,10 @@
 **There's a file on Github somewhere, and you'd like to edit it and post a new version. For example a Chemdraw file where you'd like to change the structure of a molecule.**
 
-With a Github account you should be able to download the file from the relevant repository ("repo"), modify it and upload a new version (renamed file). If you can't, you need to be given extra permissions. Ping an admin person.
+With a Github account you should be able to download the file from the relevant repository ("repo"), modify it and upload a new version (renamed file).
+
+<img src="https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Simple%20File%20Replacement.jpg" alt="Simple File Replacement" height="200">
+
+If you can't, you need to be given extra permissions. Ping an admin person.
 
 But doing this directly means you miss out on a powerful aspect of Github, which is able to keep all previous versions of a file without the need to change the filename, and includes a "checking" step before your version of the file is accepted. _This helps quality control_.
 

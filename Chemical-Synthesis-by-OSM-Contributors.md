@@ -1,0 +1,1 @@
+Stub: Most compounds made in OSM arise from synthesis by people contributing directly to OSM.

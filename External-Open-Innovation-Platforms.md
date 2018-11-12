@@ -1,0 +1,1 @@
+Stub: A mechanism that has not been widely explored is to submit proposals for synthetic chemistry to external "open innovation" platforms. This was [mooted for Lilly's OIDD program](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/341), but the platform closed before it could be implemented.

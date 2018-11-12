@@ -4,3 +4,8 @@
 [[How to use Issues]]
 
 [[The Platform, Software]]
+
+## Sourcing Chemical Compounds
+[[Chemical Synthesis by OSM Contributors]]
+
+[[External Open Innovation Platforms]]

@@ -1,5 +1,7 @@
 # The OSM Platform
 
+Github is used extensively. There are discussions ongoing about [how we might improve it](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/580) for our purposes.
+
 # Non-platform Software Frequently Used
 
 # How Things are Measured

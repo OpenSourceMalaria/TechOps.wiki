@@ -4,7 +4,7 @@ To start a new Issue, click “New issue” (top right under the “Issues” ta
 
 ![](https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Issues.png)
 
-To read discussion on a particular comment, click on the issue tile. Scroll down and use the text editor to comment. Images and other files can be added to issue comments by copy/pasting or clicking/dragging directly into the text editor. The “Preview” tab lets you see what the text will look like when displayed on the web page. You can also insert links, bulleted lists, or checklists in Issue comments.
+To read discussion on a particular topic, click on the issue tile. Scroll down and use the text editor to comment. Images and other files can be added to issue comments by copy/pasting or clicking/dragging directly into the text editor. The “Preview” tab lets you see what the text will look like when displayed on the web page. You can also insert links, bulleted lists, or checklists in Issue comments.
 
 ![](https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Issue%20comment.png)
 

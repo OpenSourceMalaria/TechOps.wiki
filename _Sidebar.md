@@ -1,17 +1,17 @@
 ## Using Github
-[[Getting Started]]
+### [[Getting Started]]
 
-[[Navigation]]
+### [[Navigation]]
 
-[[Discussion: The "Issues" Tab]]
+### [[Discussion: The "Issues" Tab]]
 
-[[File Repositories: The "Code" Tab]]
+### [[File Repositories: The "Code" Tab]]
 
-[[Updating the Story: The "Wiki" Tab]]
+### [[Updating the Story: The "Wiki" Tab]]
 
-[[The Platform, Software]]
+### [[The Platform, Software]]
 
 ## Sourcing Chemical Compounds
-[[Chemical Synthesis by OSM Contributors]]
+### [[Chemical Synthesis by OSM Contributors]]
 
-[[External Open Innovation Platforms]]
+### [[External Open Innovation Platforms]]

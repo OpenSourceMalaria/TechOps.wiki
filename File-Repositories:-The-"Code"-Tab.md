@@ -2,7 +2,7 @@ The “code” tab contains a list of all files related to the repository that h
 
 **File Sharing (Web)**
 
-You can upload files by clicking the “Add file” dropdown and choosing “Upload files”. To download files, navigate to the appropriate file and click “Download”.
+You can upload files by clicking the “Add file” dropdown and choosing “Upload files”. To download files, navigate to the appropriate file and click “Download”. If you are editing a downloaded file, it must be renamed before re-uploading.
 
 ![](https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Web%20nav.png)
 

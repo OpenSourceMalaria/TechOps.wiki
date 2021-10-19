@@ -4,7 +4,6 @@ At the top left of any repository, there’s a directory that shows the reposito
 
 ![](https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Repo%20Heading.png)
 
-Repositories contain all shared files, discussion, and background information for a project.
 Beneath this, there are tabs such as “Code,” “Issues,” and “Wiki.” 
 
 ![](https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Repo%20Tabs.png)

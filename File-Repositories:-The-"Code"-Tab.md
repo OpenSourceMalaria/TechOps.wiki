@@ -8,7 +8,7 @@ You can upload files by clicking the “Add file” dropdown and choosing “Upl
 
 **File Sharing (GitHub Desktop)**
 
-A more powerful option for file sharing is to use the GitHub desktop application (https://desktop.github.com). This duplicates a copy of all the files in a repository on your computer and allows any edits or additions to be synced back and forth easily, a little like Dropbox. This method also eliminates the need to rename the file, saves version history, and allows a double check before major changes are made to a file. 
+A more powerful option for file sharing is to use the [GitHub desktop application](https://desktop.github.com). This duplicates a copy of all the files in a repository on your computer and allows any edits or additions to be synced back and forth easily, a little like Dropbox. This method also eliminates the need to rename the file, saves version history, and allows a double check before major changes are made to a file. 
 
 ![](https://github.com/OpenSourceMalaria/TechOps/blob/master/Wiki%20Files/Pull%20req.png)
 

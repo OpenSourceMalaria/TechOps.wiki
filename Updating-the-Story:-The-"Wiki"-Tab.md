@@ -16,4 +16,4 @@ Similar to Issues, the wiki also has a “Preview” tab which lets you see what
 
 Images cannot be added to the wiki by copy/pasting or clicking/dragging. The files must first be uploaded to the repository in the code tab (there is usually a folder titled “Wiki Files”), and then inserted. Clicking the image symbol on the formatting bar will help you ensure that the image will display correctly.
 
-The image URL can be found by navigating to the file in the wiki and copying the web address. It should look something like this: https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Amide%20Library%20v2.cdx
+The image URL can be found by navigating to the file in the "code" tab and copying the web address. It should look something like this: https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Amide%20Library%20v2.cdx

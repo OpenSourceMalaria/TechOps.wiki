@@ -1,7 +1,13 @@
 ## Using Github
-[[How to work on documents together]]
+[[Getting Started]]
 
-[[How to use Issues]]
+[[Navigation]]
+
+[[Discussion: The "Issues" Tab]]
+
+[[File Repositories: The "Code" Tab]]
+
+[[Updating the Story: The "Wiki" Tab]]
 
 [[The Platform, Software]]
 

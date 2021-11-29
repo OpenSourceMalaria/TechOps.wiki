@@ -5,6 +5,8 @@
 
 ### [[Discussion: The "Issues" Tab]]
 
+#### [[How to Use Issues]]
+
 ### [[File Repositories: The "Code" Tab]]
 
 ### [[Updating the Story: The "Wiki" Tab]]

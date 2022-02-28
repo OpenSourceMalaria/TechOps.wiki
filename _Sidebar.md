@@ -13,7 +13,10 @@
 
 ### [[The Platform, Software]]
 
+### [[Other Resources]]
+
 ## Sourcing Chemical Compounds
+
 ### [[Chemical Synthesis by OSM Contributors]]
 
 ### [[External Open Innovation Platforms]]
